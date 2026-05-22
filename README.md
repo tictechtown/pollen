@@ -32,7 +32,7 @@ npm ci
 ### Run (development)
 
 ```bash
-npm run start
+npm run start1
 ```
 
 Then choose a target:
